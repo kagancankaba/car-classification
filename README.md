@@ -6,12 +6,16 @@ A deep learning model that classifies car images into 8 body types using Efficie
 
 ## Classes
 
-| # | Class | # | Class |
-|---|-------|---|-------|
-| 1 | SUV | 5 | Sedan |
-| 2 | Van | 6 | Station Wagon |
-| 3 | Open Wheel (F1) | 7 | Hatchback |
-| 4 | Micro | 8 | Pick-up |
+| # | Class |
+|---|-------|
+| 1 | SUV |
+| 2 | Van |
+| 3 | Open Wheel (F1) |
+| 4 | Micro |
+| 5 | Sedan |
+| 6 | Station Wagon |
+| 7 | Hatchback |
+| 8 | Pick-up |
 
 ## Results
 
